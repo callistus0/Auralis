@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment / secret files (root + frontend + anywhere)
+.env
+*.env
+
+# Databases (optional)
+*.db
+
+# VS Code
+.vscode/
