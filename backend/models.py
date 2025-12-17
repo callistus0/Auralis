@@ -31,6 +31,7 @@ class Session(Base):
     user = relationship("User", back_populates="sessions")
     messages = relationship("Message", back_populates="session", cascade="all, delete-orphan")
     logs = relationship("LogEvent", back_populates="session", cascade="all, delete-orphan")
+    form_responses = relationship("FormResponse", back_populates="session", cascade="all, delete-orphan")
 
 
 # -------------------------------------------------------------
@@ -82,3 +83,18 @@ class CheckIn(Base):
     created_at = Column(DateTime(timezone=True), server_default=func.now())
 
     user = relationship("User", back_populates="checkins")
+
+
+# -------------------------------------------------------------
+# ✅ Form Responses Table (FIXES your ImportError)
+# -------------------------------------------------------------
+class FormResponse(Base):
+    __tablename__ = "form_responses"
+
+    id = Column(Integer, primary_key=True, index=True)
+    session_id = Column(Integer, ForeignKey("sessions.id"), nullable=False)
+    form_name = Column(String(50), nullable=False, default="AQ")
+    answers_json = Column(Text, nullable=False)
+    created_at = Column(DateTime(timezone=True), server_default=func.now())
+
+    session = relationship("Session", back_populates="form_responses")

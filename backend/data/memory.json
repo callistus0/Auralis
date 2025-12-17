@@ -61,5 +61,191 @@
     "history": [],
     "emotions": [],
     "last_reflection": null
+  },
+  "54": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "55": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "56": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "57": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "58": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "59": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "60": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "61": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "62": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "63": {
+    "stage": "intro",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null
+  },
+  "64": {
+    "stage": "mode_choice",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "profile": {
+      "name": "Callistus"
+    }
+  },
+  "65": {
+    "stage": "form_intro",
+    "mode": "form_assistant",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "profile": {
+      "name": "Callistus"
+    }
+  },
+  "66": {
+    "stage": "mode_choice",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "profile": {
+      "name": "Micnel"
+    }
+  },
+  "67": {
+    "stage": "info_intro",
+    "mode": "info_library",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "profile": {
+      "name": "Callistus"
+    }
+  },
+  "68": {
+    "stage": "info_followup",
+    "mode": "info_library",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "user_name": "Micnel"
+  },
+  "69": {
+    "stage": "info_followup",
+    "mode": "info_library",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "user_name": "callistus"
+  },
+  "70": {
+    "stage": "info_followup",
+    "mode": "info_library",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "user_name": "callistus",
+    "topic": "tell me about autism"
+  },
+  "71": {
+    "stage": "info_followup",
+    "mode": "info_library",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "user_name": "callistus",
+    "topic": "tell me about autism"
+  },
+  "72": {
+    "stage": "info_followup",
+    "mode": "info_library",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "user_name": "callistus",
+    "topic": "tell me about autism"
+  },
+  "73": {
+    "stage": "form_help",
+    "mode": "form_assistant",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "user_name": "callistus",
+    "topic": null
+  },
+  "74": {
+    "stage": "info_intro",
+    "mode": "info_library",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "user_name": "callistus"
+  },
+  "75": {
+    "stage": "ask_name",
+    "mode": null,
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "user_name": null
+  },
+  "76": {
+    "stage": "info_intro",
+    "mode": "info_library",
+    "history": [],
+    "emotions": [],
+    "last_reflection": null,
+    "user_name": "callistus"
   }
 }
